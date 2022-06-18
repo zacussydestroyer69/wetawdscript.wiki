@@ -1,5 +1,7 @@
 ok so uhhhh
 this should be enough for u to figur this out im lazy
+
+run .tard file with `py [directory to interpreter source code] [directiory to .tard file]`
 ```
 set{ x = ! }
 write( hello world @x )
